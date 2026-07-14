@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Search </title>
+    <link rel="icon" href="shutter.png" type="image/x-icon">
+    <link rel="stylesheet" href="img.css">
+     <link href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"> 
+
+      <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <div class="name">
+              <h1>Photo Explorer</h1>
+        </div>
+    </nav>
+     
+        <header>
+        
+        <form action="">
+            <div class="search-container">
+                <input type="text" placeholder="Search Images" class="search-input">            
+                 <span class="material-icons">search</span>
+           </div>    
+        </form>
+     </header><!--end header-->
+
+     <main>
+        <section>
+            <div class="images-container">
+                <h2>No Image to show.</h2>
+            </div>
+                <button class="loadMoreBtn">Load More</button>
+        </section>
+     </main>
+
+     <!-- preview image -->
+      <div class="image-modal" id="imageModal">
+    <span class="close-btn">&times;</span>
+    <img id="modalImg">
+</div>
+    <script src="img.js"></script>
+</body>
+</html>
